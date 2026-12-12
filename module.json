@@ -1,0 +1,17 @@
+{
+  "id": "eda-spell-sources",
+  "title": "Eda’s Spell Sources",
+  "description": "Separate spell save DCs and attack bonuses by class, item, consumable or feature. Inspect spell origins and manage exceptions from the sheet header.",
+  "version": "0.1.0",
+  "url": "https://github.com/edakanari/eda-spell-sources",
+  "manifest": "https://raw.githubusercontent.com/edakanari/eda-spell-sources/main/module.json",
+  "download": "https://raw.githubusercontent.com/edakanari/eda-spell-sources/main/dist/eda-spell-sources-v0.1.0.zip",
+  "compatibility": { "minimum": "14.367", "maximum": "14.999" },
+  "authors": [{ "name": "Eda" }],
+  "relationships": {
+    "systems": [{ "id": "dnd5e", "type": "system", "compatibility": { "minimum": "5.3.3", "maximum": "6.999.999" } }],
+    "requires": [{ "id": "lib-wrapper", "type": "module", "compatibility": { "minimum": "1.13.5.1" } }]
+  },
+  "esmodules": ["scripts/main.mjs"],
+  "styles": ["styles/sources.css"]
+}

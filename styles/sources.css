@@ -1,0 +1,38 @@
+.ess-panel {
+  --ess-lilac: light-dark(#654093, #d4b8ff);
+  --ess-gold: light-dark(#87500d, #f8cc80);
+  --ess-rule: color-mix(in srgb, currentColor 22%, transparent);
+  --ess-wash: color-mix(in srgb, var(--ess-lilac) 10%, transparent);
+  font: 14px/1.4 var(--font-primary, sans-serif);
+  max-height: min(72vh, 760px);
+  overflow: auto;
+  padding: 2px 5px 4px;
+  text-align: left;
+  font-variant-numeric: tabular-nums;
+}
+.ess-panel [hidden] { display: none !important; }
+.ess-panel :is(input[type="number"], input[type="text"], select, input[type="search"]) {
+  width: 100%; min-width: 0; margin-top: 4px; font: inherit; height: 32px;
+}
+.ess-panel label { display: block; margin: 6px 0; font-weight: 550; }
+.ess-panel h4 { font: 600 15px/1.4 var(--font-primary, sans-serif); margin: 15px 0 0; color: var(--ess-lilac); }
+.ess-panel p { margin: 10px 0; }
+.ess-panel small, .ess-panel .ess-tip { display: block; font-size: 13px; opacity: .87; line-height: 1.4; }
+.ess-panel .ess-head { border-bottom: 1px solid var(--ess-rule); padding: 0 0 10px; }
+.ess-panel .ess-head strong { font-size: 19px; display: block; overflow-wrap: anywhere; }
+.ess-panel .ess-head span { font-size: 12px; color: var(--ess-lilac); font-weight: 700; text-transform: uppercase; letter-spacing: .08em; }
+.ess-panel .ess-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.ess-panel .ess-rows { margin: 10px 0; padding: 9px; border: 1px solid var(--ess-rule); border-radius: 6px; }
+.ess-panel summary { cursor: pointer; }
+.ess-panel .ess-change { display: flex; gap: 8px; justify-content: space-between; font-size: 13px; overflow-wrap: anywhere; margin-top: 7px; }
+.ess-panel [data-ess-picks] button { display: inline-block; width: auto; font-size: 13px; margin: 4px 5px 6px 0; }
+.ess-panel .ess-classes { display: flex; gap: 6px; flex-wrap: wrap; margin: 12px 0; }
+.ess-panel .ess-classes > div { flex: 1 1 150px; background: var(--ess-wash); border-radius: 5px; padding: 9px 12px; }
+.ess-panel .ess-classes strong { display: block; color: var(--ess-lilac); }
+.ess-panel .ess-filter { display: grid; grid-template-columns: 1fr 1.35fr auto; gap: 10px; align-items: center; }
+.ess-panel .ess-filter label { display: flex; gap: 4px; align-items: center; font-size: 13px; }
+.ess-panel .ess-row { display: grid; grid-template-columns: 2fr 1.25fr .45fr .75fr 50px; align-items: center; gap: 8px; padding: 9px 7px; border-bottom: 1px solid var(--ess-rule); overflow-wrap: anywhere; }
+.ess-panel .ess-row button { min-width: 0; padding: 3px; font-size: 13px; }
+.ess-panel .ess-labels { color: var(--ess-lilac); font-size: 13px; font-weight: 650; }
+.ess-panel .ess-results { overflow: auto; max-height: 39vh; scrollbar-gutter: stable; }
+.ess-panel [data-ess-attention="1"] small { color: var(--ess-gold); opacity: 1; }
